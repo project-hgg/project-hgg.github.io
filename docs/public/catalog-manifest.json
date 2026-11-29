@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.29.1249",
+  "version": "2026.11.29.1403",
   "totalGames": 58620,
   "rawBytes": 111201509,
   "rawMb": 106.05,
@@ -8,6 +8,6 @@
   "offsetsBytes": 1000530,
   "hfDataset": "aurostron/hogamegata",
   "hfFile": "catalog.raw",
-  "updatedAt": "2026-11-29T12:49:09.324Z",
-  "newGamesAppended": 151
+  "updatedAt": "2026-11-29T14:03:43.086Z",
+  "newGamesAppended": 0
 }
