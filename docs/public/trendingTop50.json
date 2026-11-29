@@ -1,25 +1,27 @@
 [
   {
     "rank": 1,
-    "slug": "lethal-company",
-    "title": "Lethal Company",
-    "category": "viral-indie",
-    "score": 99,
-    "reason": "A massively popular co-op horror game that continues to dominate streaming and community discussions.",
-    "sources": [
-      "Community Buzz"
-    ]
-  },
-  {
-    "rank": 2,
     "slug": "buckshot-roulette--1",
     "title": "Buckshot Roulette",
     "category": "viral-indie",
     "score": 99,
-    "reason": "A highly viral and unique indie horror game trending across platforms and community discussions.",
+    "reason": "A massively viral indie darling, explicitly mentioned and highly trending across platforms for its unique gameplay.",
     "sources": [
       "Itch.io",
-      "Community Buzz"
+      "Community Buzz",
+      "Prompt Guidance"
+    ]
+  },
+  {
+    "rank": 2,
+    "slug": "lethal-company",
+    "title": "Lethal Company",
+    "category": "viral-indie",
+    "score": 99,
+    "reason": "A breakout viral sensation in co-op horror, explicitly mentioned as a trending title to prioritize.",
+    "sources": [
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
@@ -28,9 +30,10 @@
     "title": "Dead by Daylight",
     "category": "community-favorite",
     "score": 98,
-    "reason": "Consistently a top seller and community favorite for its ongoing multiplayer horror experience.",
+    "reason": "Consistently a top seller and community favorite on Steam, further boosted by recent content like the 'Terrifier' DLC.",
     "sources": [
-      "Steam"
+      "Steam",
+      "Community Buzz"
     ]
   },
   {
@@ -39,445 +42,451 @@
     "title": "Silent Hill 2",
     "category": "classic-revival",
     "score": 97,
-    "reason": "An enduring classic of psychological horror, consistently discussed and anticipated for its upcoming remake, keeping the original relevant.",
+    "reason": "The highly anticipated remake of a horror classic continues to generate significant buzz and sales on Steam.",
     "sources": [
+      "Steam",
       "Community Buzz"
     ]
   },
   {
     "rank": 5,
-    "slug": "itch-voices-of-the-void-alpha",
-    "title": "\"Voices Of The Void\" Alpha",
-    "category": "viral-indie",
-    "score": 97,
-    "reason": "A highly anticipated and trending indie horror game, frequently discussed in the community.",
+    "slug": "phasmophobia",
+    "title": "Phasmophobia",
+    "category": "community-favorite",
+    "score": 96,
+    "reason": "A perennial favorite for co-op ghost hunting, consistently played and discussed by streamers and communities, and a Steam top seller.",
     "sources": [
-      "Itch.io",
+      "Steam",
       "Community Buzz"
     ]
   },
   {
     "rank": 6,
-    "slug": "resident-evil-village",
-    "title": "Resident Evil Village",
-    "category": "blockbuster",
-    "score": 96,
-    "reason": "A recent installment in the iconic Resident Evil franchise, maintaining strong player engagement and community discussion.",
+    "slug": "am-i-nima",
+    "title": "Am I Nima",
+    "category": "viral-indie",
+    "score": 95,
+    "reason": "Trending on Steam and highlighted by horror game curators as an outstanding new indie title.",
     "sources": [
+      "Steam",
       "Community Buzz"
     ]
   },
   {
     "rank": 7,
-    "slug": "silent-hill-townfall",
-    "title": "Silent Hill: Townfall",
-    "category": "blockbuster",
-    "score": 96,
-    "reason": "High anticipation for an upcoming title in the iconic Silent Hill franchise, generating significant community buzz.",
+    "slug": "sons-of-the-forest",
+    "title": "Sons of the Forest",
+    "category": "community-favorite",
+    "score": 95,
+    "reason": "A highly popular survival horror game with a strong community, explicitly mentioned as a trending title to prioritize.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 8,
-    "slug": "clive-barkers-hellraiser-revival",
-    "title": "Clive Barker's Hellraiser: Revival",
-    "category": "classic-revival",
-    "score": 95,
-    "reason": "A new horror title leveraging a classic horror IP, generating buzz on Steam and community channels.",
+    "slug": "voices-of-the-void--1",
+    "title": "Voices of the Void",
+    "category": "viral-indie",
+    "score": 94,
+    "reason": "A highly rated and trending Itch.io title, explicitly mentioned as a viral indie darling.",
     "sources": [
-      "Steam",
-      "Community Buzz"
+      "Itch.io",
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 9,
-    "slug": "crow-country",
-    "title": "Crow Country",
-    "category": "viral-indie",
-    "score": 95,
-    "reason": "A recently released retro-style survival horror game that has garnered significant critical and community praise.",
+    "slug": "silent-hill-f",
+    "title": "SILENT HILL f",
+    "category": "blockbuster",
+    "score": 93,
+    "reason": "High anticipation for the next major installment in the iconic Silent Hill franchise, driving pre-order buzz on Steam.",
     "sources": [
-      "Community Buzz"
+      "Steam"
     ]
   },
   {
     "rank": 10,
-    "slug": "phasmophobia",
-    "title": "Phasmophobia",
-    "category": "community-favorite",
-    "score": 94,
-    "reason": "An enduringly popular co-op ghost hunting game, consistently played and streamed.",
+    "slug": "iron-lung",
+    "title": "Iron Lung",
+    "category": "viral-indie",
+    "score": 92,
+    "reason": "A unique and terrifying short horror experience that maintains viral popularity, explicitly mentioned as a trending title.",
     "sources": [
-      "Steam",
-      "Community Buzz"
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 11,
-    "slug": "signalis",
-    "title": "Signalis",
+    "slug": "clive-barkers-hellraiser-revival",
+    "title": "Clive Barker's Hellraiser: Revival",
     "category": "viral-indie",
-    "score": 94,
-    "reason": "A critically acclaimed psychological survival horror game with a dedicated fanbase, frequently recommended in horror communities.",
+    "score": 92,
+    "reason": "A new indie horror game leveraging a classic horror IP, gaining traction on Steam and in community discussions.",
     "sources": [
+      "Steam",
       "Community Buzz"
     ]
   },
   {
     "rank": 12,
-    "slug": "doki-doki-literature-club--1",
-    "title": "Doki Doki Literature Club",
+    "slug": "itch-garula-the-freak-circus",
+    "title": "The Freak Circus",
     "category": "viral-indie",
-    "score": 93,
-    "reason": "A psychological horror visual novel that continues to trend due to its unique narrative and twists.",
+    "score": 91,
+    "reason": "A top trending indie horror game on Itch.io, capturing attention with its unique premise.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 13,
-    "slug": "iron-lung",
-    "title": "Iron Lung",
+    "slug": "mouthwashing",
+    "title": "Mouthwashing",
     "category": "viral-indie",
-    "score": 93,
-    "reason": "A short, intense, and viral horror experience that continues to be discussed and played by content creators.",
+    "score": 91,
+    "reason": "A disturbing and impactful indie horror game that has garnered significant attention, explicitly mentioned as a trending title.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 14,
-    "slug": "the-last-of-us-part-i",
-    "title": "The Last of Us Part I",
-    "category": "blockbuster",
-    "score": 92,
-    "reason": "A critically acclaimed survival horror narrative, maintaining strong sales and player interest.",
+    "slug": "dead-space--1",
+    "title": "Dead Space",
+    "category": "classic-revival",
+    "score": 90,
+    "reason": "The recent remake of the beloved sci-fi survival horror classic remains a strong seller on Steam.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 15,
-    "slug": "the-last-of-us-part-ii-remastered",
-    "title": "The Last of Us Part II Remastered",
-    "category": "blockbuster",
-    "score": 92,
-    "reason": "The remastered sequel to a beloved survival horror, continuing to attract players.",
+    "slug": "crow-country",
+    "title": "Crow Country",
+    "category": "viral-indie",
+    "score": 90,
+    "reason": "A retro-inspired survival horror game gaining significant critical and community praise, explicitly mentioned as a trending title.",
     "sources": [
-      "Steam"
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 16,
-    "slug": "mouthwashing",
-    "title": "Mouthwashing",
+    "slug": "signalis",
+    "title": "Signalis",
     "category": "viral-indie",
-    "score": 92,
-    "reason": "A unique and disturbing indie horror game that has recently gained viral attention for its unsettling atmosphere.",
+    "score": 90,
+    "reason": "A critically acclaimed psychological survival horror game with a dedicated fanbase, explicitly mentioned as a trending title.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Prompt Guidance"
     ]
   },
   {
     "rank": 17,
-    "slug": "dead-space--1",
-    "title": "Dead Space",
-    "category": "classic-revival",
-    "score": 91,
-    "reason": "The remake of a beloved survival horror classic, still performing well on sales charts.",
+    "slug": "the-outlast-trials",
+    "title": "The Outlast Trials",
+    "category": "community-favorite",
+    "score": 90,
+    "reason": "The multiplayer entry in the Outlast series is a popular choice for co-op horror and streamer content.",
     "sources": [
-      "Steam"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 18,
-    "slug": "casualties-unknown",
-    "title": "Casualties: Unknown",
+    "slug": "doki-doki-literature-club--1",
+    "title": "Doki Doki Literature Club",
     "category": "viral-indie",
-    "score": 90,
-    "reason": "A new indie horror title gaining traction on Steam's top sellers list.",
+    "score": 89,
+    "reason": "Continues to trend on Itch.io due to its unique blend of visual novel and psychological horror.",
+    "sources": [
+      "Itch.io"
+    ]
+  },
+  {
+    "rank": 19,
+    "slug": "resident-evil-village",
+    "title": "Resident Evil Village",
+    "category": "blockbuster",
+    "score": 89,
+    "reason": "A recent and popular entry in the iconic Resident Evil series, maintaining strong player engagement.",
+    "sources": [
+      "Community Buzz",
+      "Inferred Popularity"
+    ]
+  },
+  {
+    "rank": 20,
+    "slug": "the-mortuary-assistant",
+    "title": "The Mortuary Assistant",
+    "category": "viral-indie",
+    "score": 89,
+    "reason": "A unique and terrifying indie horror game that achieved viral status and remains a community favorite.",
+    "sources": [
+      "Community Buzz",
+      "Inferred Popularity"
+    ]
+  },
+  {
+    "rank": 21,
+    "slug": "the-last-of-us-part-ii-remastered",
+    "title": "The Last of Us Part II Remastered",
+    "category": "blockbuster",
+    "score": 88,
+    "reason": "The remastered version of a critically acclaimed post-apocalyptic horror-survival game maintains strong sales on Steam.",
     "sources": [
       "Steam"
     ]
   },
   {
-    "rank": 19,
-    "slug": "silver-pines",
-    "title": "Silver Pines",
-    "category": "viral-indie",
-    "score": 90,
-    "reason": "An upcoming indie horror game frequently highlighted in community discussions and 'most anticipated' lists.",
-    "sources": [
-      "Community Buzz"
-    ]
-  },
-  {
-    "rank": 20,
-    "slug": "curse-of-resthaven",
-    "title": "Curse of Resthaven",
-    "category": "viral-indie",
-    "score": 89,
-    "reason": "An upcoming indie horror game generating buzz in community 'most anticipated' lists.",
-    "sources": [
-      "Community Buzz"
-    ]
-  },
-  {
-    "rank": 21,
-    "slug": "itch-garula-the-freak-circus",
-    "title": "The Freak Circus",
-    "category": "viral-indie",
-    "score": 89,
-    "reason": "A top-trending indie horror game on Itch.io, indicating strong current player interest.",
-    "sources": [
-      "Itch.io"
-    ]
-  },
-  {
     "rank": 22,
-    "slug": "the-road-of-dust-and-sorrow",
-    "title": "The Road of Dust and Sorrow",
-    "category": "viral-indie",
+    "slug": "amnesia-the-bunker",
+    "title": "Amnesia: The Bunker",
+    "category": "blockbuster",
     "score": 88,
-    "reason": "An upcoming indie horror game featured in trending YouTube videos and community discussions.",
+    "reason": "The latest installment in the Amnesia series, offering a fresh take on survival horror, remains highly relevant.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 23,
-    "slug": "last-seen-online--1",
-    "title": "Last Seen Online",
+    "slug": "madison",
+    "title": "Madison",
     "category": "viral-indie",
-    "score": 87,
-    "reason": "A trending indie horror game on Itch.io, capturing community attention.",
+    "score": 88,
+    "reason": "A well-received psychological horror game that gained significant attention upon release and maintains a strong following.",
     "sources": [
-      "Itch.io"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 24,
-    "slug": "lsd-revamped",
-    "title": "LSD: Revamped",
-    "category": "viral-indie",
+    "slug": "the-last-of-us-part-i",
+    "title": "The Last of Us Part I",
+    "category": "blockbuster",
     "score": 87,
-    "reason": "An upcoming indie horror game gaining attention in community 'most anticipated' lists.",
+    "reason": "The foundational game in the popular post-apocalyptic horror series continues to attract new players on Steam.",
     "sources": [
-      "Community Buzz"
+      "Steam"
     ]
   },
   {
     "rank": 25,
-    "slug": "itch-blight",
-    "title": "BLIGHT",
+    "slug": "poppy-playtime",
+    "title": "Poppy Playtime",
     "category": "viral-indie",
-    "score": 86,
-    "reason": "An upcoming indie horror game generating buzz in community 'most anticipated' lists.",
+    "score": 87,
+    "reason": "A popular episodic horror game, especially among younger audiences and YouTubers, maintaining consistent buzz.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 26,
-    "slug": "bloody-hell-hotel",
-    "title": "Bloody Hell Hotel",
+    "slug": "visage",
+    "title": "Visage",
     "category": "viral-indie",
-    "score": 85,
-    "reason": "An upcoming indie horror game featured in trending YouTube videos and community discussions.",
+    "score": 87,
+    "reason": "Often cited as one of the scariest indie horror games, it continues to be recommended and played by horror enthusiasts.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 27,
-    "slug": "itch-eve",
-    "title": "Eve",
+    "slug": "garten-of-banban",
+    "title": "Garten of Banban",
     "category": "viral-indie",
-    "score": 84,
-    "reason": "An upcoming indie horror game gaining attention in community 'most anticipated' lists.",
+    "score": 86,
+    "reason": "Another indie horror game popular with a younger demographic and content creators, generating ongoing discussion.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 28,
-    "slug": "itch-vincent-the-secret-of-myers",
-    "title": "Vincent: The Secret of Myers",
+    "slug": "casualties-unknown",
+    "title": "Casualties: Unknown",
     "category": "viral-indie",
-    "score": 83,
-    "reason": "An indie horror game trending on Itch.io, suggesting recent community buzz.",
+    "score": 85,
+    "reason": "An emerging indie horror title making its way onto the Steam top sellers list, indicating growing interest.",
     "sources": [
-      "Itch.io"
+      "Steam"
     ]
   },
   {
     "rank": 29,
-    "slug": "itch-mag-abyss",
-    "title": "Abyss",
-    "category": "viral-indie",
-    "score": 83,
-    "reason": "An upcoming indie horror game featured in trending YouTube videos and community discussions.",
+    "slug": "five-nights-at-freddys-security-breach--1",
+    "title": "Five Nights at Freddy's: Security Breach",
+    "category": "blockbuster",
+    "score": 85,
+    "reason": "The latest major entry in the enduringly popular FNAF franchise, consistently discussed and played.",
     "sources": [
-      "Community Buzz"
+      "Community Buzz",
+      "Inferred Popularity"
     ]
   },
   {
     "rank": 30,
-    "slug": "dead-plate",
-    "title": "Dead Plate",
+    "slug": "last-seen-online--1",
+    "title": "Last Seen Online",
     "category": "viral-indie",
-    "score": 82,
-    "reason": "A popular indie horror game on Itch.io, indicating strong player engagement.",
+    "score": 84,
+    "reason": "A trending Itch.io horror game, indicating a surge in player interest for its specific style.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 31,
-    "slug": "shift-at-midnight",
-    "title": "Shift at Midnight",
+    "slug": "itch-vincent-the-secret-of-myers",
+    "title": "Vincent: The Secret of Myers",
     "category": "viral-indie",
-    "score": 82,
-    "reason": "An upcoming indie horror game highlighted in community 'most anticipated' lists for summer 2026.",
-    "sources": [
-      "Community Buzz"
-    ]
-  },
-  {
-    "rank": 32,
-    "slug": "flesh-blood-and-concrete",
-    "title": "Flesh, Blood, & Concrete",
-    "category": "viral-indie",
-    "score": 81,
-    "reason": "A trending indie horror game on Itch.io, drawing attention from the community.",
+    "score": 80,
+    "reason": "A high-rated indie horror game on Itch.io, drawing community attention.",
     "sources": [
       "Itch.io"
     ]
   },
   {
-    "rank": 33,
-    "slug": "remorses",
-    "title": "Remorses",
+    "rank": 32,
+    "slug": "penguin-colony",
+    "title": "Penguin Colony",
     "category": "viral-indie",
-    "score": 81,
-    "reason": "An upcoming indie horror game featured in trending YouTube videos and community discussions.",
+    "score": 80,
+    "reason": "Featured in a 'New Horror Games' list, indicating it's an anticipated or recently released indie title.",
+    "sources": [
+      "Community Buzz"
+    ]
+  },
+  {
+    "rank": 33,
+    "slug": "silver-pines",
+    "title": "Silver Pines",
+    "category": "viral-indie",
+    "score": 80,
+    "reason": "Highlighted by horror curators as an outstanding new indie horror game.",
     "sources": [
       "Community Buzz"
     ]
   },
   {
     "rank": 34,
-    "slug": "elevator-hitch",
-    "title": "Elevator Hitch",
+    "slug": "tenebris-somnia",
+    "title": "Tenebris Somnia",
     "category": "viral-indie",
     "score": 80,
-    "reason": "An indie horror game trending on Itch.io, showing current player interest.",
+    "reason": "Recognized by horror game curators as a notable new indie release.",
     "sources": [
-      "Itch.io"
+      "Community Buzz"
     ]
   },
   {
     "rank": 35,
-    "slug": "itch-1998-found-footage-backroom-horror-game-free-microphone-sensitive-demo-game",
-    "title": "1998 - Found Footage Backroom Horror Game FREE (Microphone Sensitive Demo Game)",
+    "slug": "dead-plate",
+    "title": "Dead Plate",
     "category": "viral-indie",
     "score": 79,
-    "reason": "A unique found-footage horror demo trending on Itch.io, appealing to niche horror fans.",
+    "reason": "Trending on Itch.io, indicating a recent spike in popularity among indie horror enthusiasts.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 36,
-    "slug": "zoo-protocol",
-    "title": "Zoo Protocol",
+    "slug": "blood",
+    "title": "Blood",
     "category": "viral-indie",
     "score": 79,
-    "reason": "An upcoming indie horror game featured in trending YouTube videos and community discussions.",
+    "reason": "Mentioned by horror game curators as a new and noteworthy indie title.",
     "sources": [
       "Community Buzz"
     ]
   },
   {
     "rank": 37,
-    "slug": "penguin-colony",
-    "title": "Penguin Colony",
+    "slug": "curse-of-resthaven",
+    "title": "Curse of Resthaven",
     "category": "viral-indie",
-    "score": 78,
-    "reason": "A unique upcoming indie horror game highlighted in community 'new horror games' lists.",
+    "score": 79,
+    "reason": "Featured in a list of new horror games, indicating it's gaining attention in the indie scene.",
     "sources": [
       "Community Buzz"
     ]
   },
   {
     "rank": 38,
-    "slug": "paper-lily-chapter-1",
-    "title": "Paper Lily: Chapter 1",
+    "slug": "flesh-blood-and-concrete",
+    "title": "Flesh, Blood, & Concrete",
     "category": "viral-indie",
-    "score": 77,
-    "reason": "The first chapter of an indie horror game trending on Itch.io, building anticipation.",
+    "score": 78,
+    "reason": "A trending Itch.io horror game, attracting players with its evocative title and themes.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 39,
-    "slug": "tenebris-somnia",
-    "title": "Tenebris Somnia",
+    "slug": "elevator-hitch",
+    "title": "Elevator Hitch",
     "category": "viral-indie",
     "score": 77,
-    "reason": "An upcoming indie horror game featured in community 'new horror games' lists.",
+    "reason": "A trending Itch.io horror game, indicating a niche but active player base.",
     "sources": [
-      "Community Buzz"
+      "Itch.io"
     ]
   },
   {
     "rank": 40,
-    "slug": "missed-messages",
-    "title": "Missed Messages.",
+    "slug": "when-the-night-comes",
+    "title": "When the Night Comes",
     "category": "viral-indie",
-    "score": 76,
-    "reason": "A narrative-driven indie horror game trending on Itch.io, resonating with players.",
+    "score": 75,
+    "reason": "A trending Itch.io horror game, indicating a growing audience for its specific horror style.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 41,
-    "slug": "am-i-nima",
-    "title": "Am I Nima",
+    "slug": "paper-lily-chapter-1",
+    "title": "Paper Lily: Chapter 1",
     "category": "viral-indie",
-    "score": 75,
-    "reason": "An upcoming indie horror game featured in community 'new horror games' lists.",
+    "score": 74,
+    "reason": "A trending Itch.io horror game, with its first chapter drawing new players.",
     "sources": [
-      "Community Buzz"
+      "Itch.io"
     ]
   },
   {
     "rank": 42,
-    "slug": "blood",
-    "title": "Blood",
+    "slug": "missed-messages",
+    "title": "Missed Messages.",
     "category": "viral-indie",
-    "score": 74,
-    "reason": "An upcoming indie horror game gaining attention in community 'new horror games' lists.",
+    "score": 73,
+    "reason": "A trending Itch.io psychological horror game, known for its impactful narrative.",
     "sources": [
-      "Community Buzz"
+      "Itch.io"
     ]
   },
   {
     "rank": 43,
-    "slug": "days-gone",
-    "title": "Days Gone",
-    "category": "blockbuster",
-    "score": 73,
-    "reason": "A popular open-world survival game with strong horror elements, maintaining a presence on sales charts.",
-    "sources": [
-      "Steam"
-    ]
-  },
-  {
-    "rank": 44,
     "slug": "lies-of-p-complete-edition",
     "title": "Lies of P: Complete Edition",
     "category": "community-favorite",
@@ -488,7 +497,7 @@
     ]
   },
   {
-    "rank": 45,
+    "rank": 44,
     "slug": "umineko-no-naku-koro-ni-chiru",
     "title": "Umineko no Naku Koro ni Chiru",
     "category": "community-favorite",
@@ -499,7 +508,7 @@
     ]
   },
   {
-    "rank": 46,
+    "rank": 45,
     "slug": "arches",
     "title": "Arches",
     "category": "community-favorite",
@@ -510,7 +519,7 @@
     ]
   },
   {
-    "rank": 47,
+    "rank": 46,
     "slug": "alone-in-the-dark-the-new-nightmare--2",
     "title": "Alone in the Dark: The New Nightmare",
     "category": "community-favorite",
@@ -521,7 +530,7 @@
     ]
   },
   {
-    "rank": 48,
+    "rank": 47,
     "slug": "bubsy-3d-bubsy-visits-the-james-turrell-retrospective",
     "title": "Bubsy 3D: Bubsy Visits the James Turrell Retrospective",
     "category": "community-favorite",
@@ -532,7 +541,7 @@
     ]
   },
   {
-    "rank": 49,
+    "rank": 48,
     "slug": "terraria-calamity-mod",
     "title": "Terraria: Calamity Mod",
     "category": "community-favorite",
@@ -543,9 +552,20 @@
     ]
   },
   {
-    "rank": 50,
+    "rank": 49,
     "slug": "lurkers--2",
     "title": "Lurkers",
+    "category": "community-favorite",
+    "score": 80,
+    "reason": "Consistently popular and highly-rated horror classic.",
+    "sources": [
+      "Catalog Community Index"
+    ]
+  },
+  {
+    "rank": 50,
+    "slug": "hunter-moonstrike",
+    "title": "Hunter Moonstrike",
     "category": "community-favorite",
     "score": 80,
     "reason": "Consistently popular and highly-rated horror classic.",
