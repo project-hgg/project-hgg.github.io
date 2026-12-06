@@ -1,6 +1,6 @@
 # 📋 Pending Sync Queue (D1 & Hugging Face)
 
 > **Status**: ✅ All games synchronized
-> **Last updated**: 2026-11-29T14:03:43.086Z
+> **Last updated**: 2026-12-06T12:46:46.664Z
 
 All discovered horror games have been successfully synchronized to both Cloudflare D1 and the Hugging Face master dataset (`aurostron/hogamegata`).
