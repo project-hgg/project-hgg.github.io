@@ -1,9 +1,9 @@
 {
-  "commitSha": "ebecae4",
-  "fullSha": "ebecae4263337f8c7f27e08090f20d09574ab80d",
+  "commitSha": "eabb3b0",
+  "fullSha": "eabb3b0160f24a9be58ac16cb6ad9d33056c6310",
   "commitMessage": "chore(catalog): auto-sync weekly igdb horror games",
-  "timestamp": "2026-11-29T12:48:36Z",
-  "totalGames": 58620,
+  "timestamp": "2026-12-06T12:46:18Z",
+  "totalGames": 58838,
   "lastRetryAt": "2026-11-03T13:43:41.457Z",
   "retriedCount": 2
 }
