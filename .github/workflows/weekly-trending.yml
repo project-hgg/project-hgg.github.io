@@ -38,3 +38,9 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add docs/public/trendingTop50.json docs/public/homepage-sections.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore(data): auto-update curated weekly top 50 trending games [skip ci]" && git push origin main)
+
+      - name: Purge jsDelivr Edge Cache
+        run: |
+          curl -fsS "https://purge.jsdelivr.net/gh/project-hgg/project-hgg.github.io@main/docs/public/trendingTop50.json" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/project-hgg/project-hgg.github.io@main/docs/public/trendingTop50.json?v=2" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/project-hgg/project-hgg.github.io@main/docs/public/homepage-sections.md" || true
