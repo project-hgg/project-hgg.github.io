@@ -20,14 +20,14 @@ type: spotlight
 actionText: Browse All Trending
 actionHref: trending
 
-- luto | Featured Spotlight (Left Card)
-- the-outlast-trials
-- itch-backrooms-out-of-oxygen
-- fears-to-fathom-scratch-creek
-- smalls-island-woes
-- exile--2
-- tonight-you-die
-- make-sure-its-closed
+- resident-evil-requiem | Resident Evil Requiem (Spotlight)
+- silent-hill-2--1 | Silent Hill 2
+- resident-evil-4--1 | Resident Evil 4
+- dead-by-daylight | Dead by Daylight
+- sons-of-the-forest | Sons of the Forest
+- the-outlast-trials | The Outlast Trials
+- silent-hill-f | SILENT HILL f
+- dying-light-the-beast | Dying Light: The Beast
 
 ---
 
