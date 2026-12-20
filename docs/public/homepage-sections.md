@@ -21,13 +21,13 @@ actionText: Browse All Trending
 actionHref: trending
 
 - resident-evil-requiem | Resident Evil Requiem (Spotlight)
-- silent-hill-2--1 | Silent Hill 2
-- resident-evil-4--1 | Resident Evil 4
 - dead-by-daylight | Dead by Daylight
-- sons-of-the-forest | Sons of the Forest
-- the-outlast-trials | The Outlast Trials
 - silent-hill-f | SILENT HILL f
-- dying-light-the-beast | Dying Light: The Beast
+- resident-evil-4--1 | Resident Evil 4
+- silent-hill-2--1 | Silent Hill 2
+- phasmophobia | Phasmophobia
+- the-outlast-trials | The Outlast Trials
+- sons-of-the-forest | Sons of the Forest
 
 ---
 
