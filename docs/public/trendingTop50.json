@@ -5,33 +5,31 @@
     "title": "Resident Evil Requiem",
     "category": "blockbuster",
     "score": 99,
-    "reason": "Dominating Steam top sellers this week as the newest major entry in Capcom's legendary horror franchise.",
+    "reason": "Dominating Steam top seller charts as the most anticipated survival horror release of the season.",
     "sources": [
-      "Steam",
-      "Community Buzz"
+      "Steam"
     ]
   },
   {
     "rank": 2,
-    "slug": "dead-by-daylight",
-    "title": "Dead by Daylight",
-    "category": "blockbuster",
+    "slug": "silent-hill-2--1",
+    "title": "Silent Hill 2",
+    "category": "classic-revival",
     "score": 97,
-    "reason": "Consistently maintains massive player counts and high ranking on Steam's horror charts.",
+    "reason": "Continues its strong resurgence on Steam as a premier psychological horror masterpiece.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 3,
-    "slug": "silent-hill-f",
-    "title": "SILENT HILL f",
-    "category": "blockbuster",
+    "slug": "dead-by-daylight",
+    "title": "Dead by Daylight",
+    "category": "community-favorite",
     "score": 96,
-    "reason": "Continues to generate heavy anticipation and charting performance across community wishlists and sales.",
+    "reason": "Perennial multiplayer juggernaut retaining massive concurrent player counts and steady weekly traffic.",
     "sources": [
-      "Steam",
-      "Community Buzz"
+      "Steam"
     ]
   },
   {
@@ -40,18 +38,18 @@
     "title": "Resident Evil 4",
     "category": "blockbuster",
     "score": 95,
-    "reason": "Remains a fixture on the Steam sales charts as an essential modern survival horror standard.",
+    "reason": "Maintains a top-tier sales presence on Steam thanks to enduring acclaim for its action-horror design.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 5,
-    "slug": "silent-hill-2--1",
-    "title": "Silent Hill 2",
-    "category": "classic-revival",
+    "slug": "silent-hill-f",
+    "title": "SILENT HILL f",
+    "category": "blockbuster",
     "score": 94,
-    "reason": "The acclaimed remake holds strong among top horror sellers following its major critical success.",
+    "reason": "Generating intense community wishlist momentum and high-profile discussion across major horror circles.",
     "sources": [
       "Steam"
     ]
@@ -62,29 +60,29 @@
     "title": "Phasmophobia",
     "category": "community-favorite",
     "score": 93,
-    "reason": "Perennially popular co-op ghost-hunting staple driving steady weekly engagement on Steam.",
+    "reason": "Remains a staple co-op ghost hunting phenomenon anchoring high weekly player engagement.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 7,
-    "slug": "the-outlast-trials",
-    "title": "The Outlast Trials",
+    "slug": "sons-of-the-forest",
+    "title": "Sons of the Forest",
     "category": "blockbuster",
     "score": 92,
-    "reason": "Keeps horror enthusiasts engaged with its multiplayer psychological terror updates.",
+    "reason": "Consistently favored among survival horror enthusiasts for its tense open-world cannibal encounters.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 8,
-    "slug": "sons-of-the-forest",
-    "title": "Sons of the Forest",
-    "category": "blockbuster",
+    "slug": "the-outlast-trials",
+    "title": "The Outlast Trials",
+    "category": "community-favorite",
     "score": 91,
-    "reason": "Continues to chart strongly as a premier open-world survival horror experience.",
+    "reason": "Holds strong weekly interest with its harrowing multiplayer psychological torture scenarios.",
     "sources": [
       "Steam"
     ]
@@ -95,42 +93,42 @@
     "title": "Dying Light: The Beast",
     "category": "blockbuster",
     "score": 90,
-    "reason": "Capturing massive attention from zombie survival fans on Steam's top seller boards.",
+    "reason": "Capturing zombie survival fans' attention with fast-paced parkour and terrifying nocturnal threats.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 10,
-    "slug": "dying-light-2-stay-human",
-    "title": "Dying Light 2: Stay Human",
-    "category": "blockbuster",
-    "score": 87,
-    "reason": "Maintains a resilient player base with ongoing updates and the Reloaded Edition push.",
+    "slug": "repo",
+    "title": "R.E.P.O.",
+    "category": "viral-indie",
+    "score": 89,
+    "reason": "Spiking heavily in popularity as a fresh breakout cooperative horror hit on Steam.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 11,
-    "slug": "the-last-of-us-part-i",
-    "title": "The Last of Us Part I",
-    "category": "blockbuster",
-    "score": 86,
-    "reason": "Narrative-driven survival horror classic sustaining steady presence on PC sales lists.",
+    "slug": "itch-voices-of-the-void-alpha",
+    "title": "\"Voices Of The Void\" Alpha",
+    "category": "viral-indie",
+    "score": 88,
+    "reason": "Dominating Itch.io and community spaces as an intensely atmospheric cosmic horror signals simulator.",
     "sources": [
-      "Steam"
+      "Itch.io"
     ]
   },
   {
     "rank": 12,
-    "slug": "the-last-of-us-part-ii-remastered",
-    "title": "The Last of Us Part II Remastered",
-    "category": "blockbuster",
-    "score": 85,
-    "reason": "High-profile emotional horror sequel continuing to draw strong platform engagement.",
+    "slug": "the-mortuary-assistant",
+    "title": "The Mortuary Assistant",
+    "category": "community-favorite",
+    "score": 87,
+    "reason": "Featured prominently in top indie horror recommendations for its uniquely unsettling embalming tasks.",
     "sources": [
-      "Steam"
+      "Community Buzz"
     ]
   },
   {
@@ -138,8 +136,8 @@
     "slug": "dayz",
     "title": "DayZ",
     "category": "community-favorite",
-    "score": 84,
-    "reason": "Hardcore multiplayer zombie survival veteran still pulling massive concurrent player numbers.",
+    "score": 86,
+    "reason": "Keeps steady momentum on Steam with hardcore multiplayer survival tension.",
     "sources": [
       "Steam"
     ]
@@ -149,8 +147,8 @@
     "slug": "7-days-to-die",
     "title": "7 Days to Die",
     "category": "community-favorite",
-    "score": 83,
-    "reason": "Zombie survival crafting favorite that consistently trends high on Steam.",
+    "score": 85,
+    "reason": "Retains a dedicated core audience for voxel-based zombie survival crafting.",
     "sources": [
       "Steam"
     ]
@@ -160,64 +158,63 @@
     "slug": "the-isle",
     "title": "The Isle",
     "category": "community-favorite",
-    "score": 82,
-    "reason": "Dinosaur survival horror title maintaining a dedicated and active player community.",
+    "score": 84,
+    "reason": "Popular dinosaur survival horror experience maintaining a dedicated weekly player base.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 16,
-    "slug": "barotrauma",
-    "title": "Barotrauma",
-    "category": "community-favorite",
-    "score": 80,
-    "reason": "Cooperative submarine survival horror keeping players gripped with deep-sea paranoia.",
+    "slug": "reanimal",
+    "title": "REANIMAL",
+    "category": "blockbuster",
+    "score": 82,
+    "reason": "Generating massive buzz for its deeply disturbing cooperative horror aesthetic and narrative.",
     "sources": [
       "Steam"
     ]
   },
   {
     "rank": 17,
-    "slug": "reanimal",
-    "title": "REANIMAL",
+    "slug": "doki-doki-literature-club--1",
+    "title": "Doki Doki Literature Club",
+    "category": "classic-revival",
+    "score": 81,
+    "reason": "Enduring psychological horror classic remaining a fixture on Itch.io popularity lists.",
+    "sources": [
+      "Itch.io"
+    ]
+  },
+  {
+    "rank": 18,
+    "slug": "dying-light-2-stay-human",
+    "title": "Dying Light 2: Stay Human",
     "category": "blockbuster",
     "score": 79,
-    "reason": "Dark cooperative horror adventure making waves across wishlists and community discussions.",
+    "reason": "Retains strong visibility among open-world zombie action horror titles.",
     "sources": [
       "Steam"
     ]
   },
   {
-    "rank": 18,
-    "slug": "itch-voices-of-the-void-alpha",
-    "title": "\"Voices Of The Void\" Alpha",
-    "category": "viral-indie",
-    "score": 78,
-    "reason": "A massive favorite on Itch.io and indie horror community circles for its eerie cosmic atmosphere.",
-    "sources": [
-      "Itch.io",
-      "Community Buzz"
-    ]
-  },
-  {
     "rank": 19,
-    "slug": "doki-doki-literature-club--1",
-    "title": "Doki Doki Literature Club",
-    "category": "classic-revival",
-    "score": 75,
-    "reason": "The iconic psychological horror visual novel remains perpetually popular on indie storefronts.",
+    "slug": "itch-the-freak-circus",
+    "title": "The Freak Circus",
+    "category": "viral-indie",
+    "score": 72,
+    "reason": "Unsettling carnival-themed indie horror making waves across community recommendation lists.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 20,
-    "slug": "itch-the-freak-circus",
-    "title": "The Freak Circus",
+    "slug": "itch-online-obsession",
+    "title": "Online Obsession",
     "category": "viral-indie",
-    "score": 74,
-    "reason": "Creepy indie project generating significant discussion across community platforms.",
+    "score": 71,
+    "reason": "Cyber-stalking psychological horror drawing steady traffic on Itch.io.",
     "sources": [
       "Itch.io"
     ]
@@ -227,91 +224,47 @@
     "slug": "itch-dead-plate",
     "title": "Dead Plate",
     "category": "viral-indie",
-    "score": 71,
-    "reason": "Narrative indie horror hit maintaining strong word-of-mouth popularity.",
+    "score": 70,
+    "reason": "Beloved restaurant-themed indie horror maintaining a loyal following on Itch.io.",
     "sources": [
       "Itch.io"
     ]
   },
   {
     "rank": 22,
-    "slug": "escape-the-backrooms",
-    "title": "Escape the Backrooms",
+    "slug": "elevator-hitch",
+    "title": "Elevator Hitch",
     "category": "viral-indie",
-    "score": 70,
-    "reason": "The quintessential liminal space horror exploration game featured heavily in recent YouTube roundups.",
+    "score": 67,
+    "reason": "Claustrophobic indie horror concept maintaining popularity on alternative platforms.",
     "sources": [
-      "Community Buzz"
+      "Itch.io"
     ]
   },
   {
     "rank": 23,
-    "slug": "the-mortuary-assistant",
-    "title": "The Mortuary Assistant",
-    "category": "community-favorite",
-    "score": 69,
-    "reason": "Frequently highlighted in top indie horror retrospectives and YouTube recommendation lists.",
+    "slug": "power-drill-massacre",
+    "title": "Power Drill Massacre",
+    "category": "viral-indie",
+    "score": 66,
+    "reason": "Classic lo-fi slasher horror maintaining strong visibility through early access updates.",
     "sources": [
-      "Community Buzz"
+      "Itch.io"
     ]
   },
   {
     "rank": 24,
-    "slug": "it-reaches",
-    "title": "It Reaches",
+    "slug": "project-songbird",
+    "title": "Project Songbird",
     "category": "viral-indie",
-    "score": 67,
-    "reason": "Generating intense reaction videos and viral buzz across indie horror creator channels.",
+    "score": 54,
+    "reason": "Viral indie horror title combining emotional storytelling with genuine scares on social media.",
     "sources": [
       "Community Buzz"
     ]
   },
   {
     "rank": 25,
-    "slug": "elevator-hitch",
-    "title": "Elevator Hitch",
-    "category": "viral-indie",
-    "score": 58,
-    "reason": "Unsettling indie puzzle-horror earning praise for its unique mechanical dread.",
-    "sources": [
-      "Itch.io"
-    ]
-  },
-  {
-    "rank": 26,
-    "slug": "itch-obsession",
-    "title": "Obsession",
-    "category": "viral-indie",
-    "score": 54,
-    "reason": "Stalker-themed psychological horror building a dedicated niche following.",
-    "sources": [
-      "Itch.io"
-    ]
-  },
-  {
-    "rank": 27,
-    "slug": "itch-jackknife",
-    "title": "JACKKNIFE",
-    "category": "viral-indie",
-    "score": 53,
-    "reason": "Gritty low-poly horror experience trending on indie download sites.",
-    "sources": [
-      "Itch.io"
-    ]
-  },
-  {
-    "rank": 28,
-    "slug": "itch-witchs-bound",
-    "title": "Witch’s Bound",
-    "category": "viral-indie",
-    "score": 51,
-    "reason": "Occult-themed indie release maintaining steady interest among horror fans.",
-    "sources": [
-      "Itch.io"
-    ]
-  },
-  {
-    "rank": 29,
     "slug": "dead-space--1",
     "title": "Dead Space",
     "category": "community-favorite",
@@ -322,7 +275,7 @@
     ]
   },
   {
-    "rank": 30,
+    "rank": 26,
     "slug": "inscryption",
     "title": "Inscryption",
     "category": "community-favorite",
@@ -333,7 +286,7 @@
     ]
   },
   {
-    "rank": 31,
+    "rank": 27,
     "slug": "system-shock--1",
     "title": "System Shock",
     "category": "community-favorite",
@@ -344,7 +297,7 @@
     ]
   },
   {
-    "rank": 32,
+    "rank": 28,
     "slug": "signalis",
     "title": "Signalis",
     "category": "community-favorite",
@@ -355,7 +308,7 @@
     ]
   },
   {
-    "rank": 33,
+    "rank": 29,
     "slug": "resident-evil-village",
     "title": "Resident Evil Village",
     "category": "community-favorite",
@@ -366,7 +319,7 @@
     ]
   },
   {
-    "rank": 34,
+    "rank": 30,
     "slug": "yuppie-psycho-executive-edition",
     "title": "Yuppie Psycho: Executive Edition",
     "category": "community-favorite",
@@ -377,7 +330,7 @@
     ]
   },
   {
-    "rank": 35,
+    "rank": 31,
     "slug": "resident-evil-2--1",
     "title": "Resident Evil 2",
     "category": "community-favorite",
@@ -388,7 +341,7 @@
     ]
   },
   {
-    "rank": 36,
+    "rank": 32,
     "slug": "into-the-radius",
     "title": "Into the Radius",
     "category": "community-favorite",
@@ -399,7 +352,7 @@
     ]
   },
   {
-    "rank": 37,
+    "rank": 33,
     "slug": "inside",
     "title": "Inside",
     "category": "community-favorite",
@@ -410,7 +363,7 @@
     ]
   },
   {
-    "rank": 38,
+    "rank": 34,
     "slug": "go-home-annie-an-scp-game",
     "title": "Go Home Annie: An SCP Game",
     "category": "community-favorite",
@@ -421,7 +374,7 @@
     ]
   },
   {
-    "rank": 39,
+    "rank": 35,
     "slug": "zero-escape-the-nonary-games",
     "title": "Zero Escape: The Nonary Games",
     "category": "community-favorite",
@@ -432,7 +385,7 @@
     ]
   },
   {
-    "rank": 40,
+    "rank": 36,
     "slug": "black-book",
     "title": "Black Book",
     "category": "community-favorite",
@@ -443,7 +396,7 @@
     ]
   },
   {
-    "rank": 41,
+    "rank": 37,
     "slug": "pony-island",
     "title": "Pony Island",
     "category": "community-favorite",
@@ -454,7 +407,7 @@
     ]
   },
   {
-    "rank": 42,
+    "rank": 38,
     "slug": "resident-evil-7-biohazard",
     "title": "Resident Evil 7: Biohazard",
     "category": "community-favorite",
@@ -465,7 +418,7 @@
     ]
   },
   {
-    "rank": 43,
+    "rank": 39,
     "slug": "soma",
     "title": "SOMA",
     "category": "community-favorite",
@@ -476,7 +429,7 @@
     ]
   },
   {
-    "rank": 44,
+    "rank": 40,
     "slug": "the-dark-pictures-anthology-house-of-ashes",
     "title": "The Dark Pictures Anthology: House of Ashes",
     "category": "community-favorite",
@@ -487,7 +440,7 @@
     ]
   },
   {
-    "rank": 45,
+    "rank": 41,
     "slug": "tormented-souls",
     "title": "Tormented Souls",
     "category": "community-favorite",
@@ -498,7 +451,7 @@
     ]
   },
   {
-    "rank": 46,
+    "rank": 42,
     "slug": "gtfo",
     "title": "GTFO",
     "category": "community-favorite",
@@ -509,7 +462,7 @@
     ]
   },
   {
-    "rank": 47,
+    "rank": 43,
     "slug": "visage",
     "title": "Visage",
     "category": "community-favorite",
@@ -520,7 +473,7 @@
     ]
   },
   {
-    "rank": 48,
+    "rank": 44,
     "slug": "batman-arkham-asylum",
     "title": "Batman: Arkham Asylum",
     "category": "community-favorite",
@@ -531,7 +484,7 @@
     ]
   },
   {
-    "rank": 49,
+    "rank": 45,
     "slug": "little-nightmares",
     "title": "Little Nightmares",
     "category": "community-favorite",
@@ -542,9 +495,53 @@
     ]
   },
   {
-    "rank": 50,
+    "rank": 46,
     "slug": "returnal",
     "title": "Returnal",
+    "category": "community-favorite",
+    "score": 80,
+    "reason": "Acclaimed horror title with strong community & critic consensus.",
+    "sources": [
+      "Catalog Community Index"
+    ]
+  },
+  {
+    "rank": 47,
+    "slug": "bloodstained-ritual-of-the-night",
+    "title": "Bloodstained: Ritual of the Night",
+    "category": "community-favorite",
+    "score": 80,
+    "reason": "Acclaimed horror title with strong community & critic consensus.",
+    "sources": [
+      "Catalog Community Index"
+    ]
+  },
+  {
+    "rank": 48,
+    "slug": "quake",
+    "title": "Quake",
+    "category": "community-favorite",
+    "score": 80,
+    "reason": "Acclaimed horror title with strong community & critic consensus.",
+    "sources": [
+      "Catalog Community Index"
+    ]
+  },
+  {
+    "rank": 49,
+    "slug": "bioshock",
+    "title": "BioShock",
+    "category": "community-favorite",
+    "score": 80,
+    "reason": "Acclaimed horror title with strong community & critic consensus.",
+    "sources": [
+      "Catalog Community Index"
+    ]
+  },
+  {
+    "rank": 50,
+    "slug": "observer-system-redux",
+    "title": "Observer: System Redux",
     "category": "community-favorite",
     "score": 80,
     "reason": "Acclaimed horror title with strong community & critic consensus.",
