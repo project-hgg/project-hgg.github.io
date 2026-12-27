@@ -1,13 +1,15 @@
 {
   "version": "2026.12.20.1041",
-  "totalGames": 59069,
+  "totalGames": 59202,
   "rawBytes": 111710341,
   "rawMb": 106.54,
-  "compressedBytes": 4152019,
+  "compressedBytes": 4157179,
   "compressedMb": 3.96,
   "offsetsBytes": 1014473,
   "hfDataset": "aurostron/hogamegata",
   "hfFile": "catalog.raw",
-  "updatedAt": "2026-12-20T10:41:57.810Z",
-  "newGamesAppended": 0
+  "updatedAt": "2026-12-27T10:51:05.899Z",
+  "newGamesAppended": 0,
+  "uncompressedBytes": 24793870,
+  "uncompressedMb": 23.65
 }
