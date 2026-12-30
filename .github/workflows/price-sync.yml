@@ -1,0 +1,55 @@
+name: Lean Top 500 Price Sync
+
+on:
+  schedule:
+    # Daily at 06:17 UTC (off top-of-hour CI rush)
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Top N games to sync'
+        required: false
+        default: '500'
+      itch_limit:
+        description: 'Max rotating itch.io links per run'
+        required: false
+        default: '20'
+      dry_run:
+        description: 'Compute SQL diff without writing to D1'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: lean-price-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-prices:
+    name: Sync Top 500 US Storefront Prices
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci --prefer-offline --no-audit
+
+      - name: Run Lean Diff-Upsert Price Sync
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_DATABASE_ID: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          ARGS="--limit=${{ github.event.inputs.limit || '500' }} --itch-limit=${{ github.event.inputs.itch_limit || '20' }}"
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          npx tsx scripts/sync-prices-lean.ts $ARGS
